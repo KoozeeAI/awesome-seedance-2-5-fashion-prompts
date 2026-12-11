@@ -1,6 +1,17 @@
 {
-  "case_count": 18,
+  "case_count": 23,
   "cases": [
+    {
+      "content_category": "Model Showcase",
+      "fashion_use_case": "Fashion commercial and outfit showcase",
+      "filename": "autumn-blazer-fashion-commercial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-5",
+      "product_category": "Full Outfit",
+      "raw_model": "Seedance 2.5",
+      "source_path": "cases/autumn-blazer-fashion-commercial.md",
+      "title": "Autumn Blazer Fashion Commercial"
+    },
     {
       "content_category": "Cinematic Campaign",
       "fashion_use_case": "High-fashion editorial motion with voluminous dress drape and wind-driven hem fabric behavior",
@@ -11,6 +22,28 @@
       "raw_model": "Seedance 2.5",
       "source_path": "cases/black-gown-wind-motion-editorial.md",
       "title": "Black Gown Wind Motion Editorial"
+    },
+    {
+      "content_category": "Cinematic Campaign",
+      "fashion_use_case": "Luxury fashion commercial",
+      "filename": "black-outfit-luxury-fashion-commercial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-5",
+      "product_category": "Full Outfit",
+      "raw_model": "Seedance 2.5",
+      "source_path": "cases/black-outfit-luxury-fashion-commercial.md",
+      "title": "Black Outfit Luxury Fashion Commercial"
+    },
+    {
+      "content_category": "Cinematic Campaign",
+      "fashion_use_case": "Luxury fashion campaign video featuring couture, butterfly jewelry, and a handbag",
+      "filename": "butterfly-couture-luxury-fashion-commercial.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-5",
+      "product_category": "Mixed Fashion",
+      "raw_model": "Seedance 2.5",
+      "source_path": "cases/butterfly-couture-luxury-fashion-commercial.md",
+      "title": "Butterfly Couture Luxury Fashion Commercial"
     },
     {
       "content_category": "Cinematic Campaign",
@@ -77,6 +110,17 @@
       "raw_model": "Seedance 2.5",
       "source_path": "cases/lime-green-clog-product-commercial.md",
       "title": "Lime Green Clog Product Commercial"
+    },
+    {
+      "content_category": "Cinematic Campaign",
+      "fashion_use_case": "Luxury fashion film featuring a handbag showcase",
+      "filename": "miu-miu-handbag-luxury-fashion-film.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-5",
+      "product_category": "Handbag",
+      "raw_model": "Seedance 2.5",
+      "source_path": "cases/miu-miu-handbag-luxury-fashion-film.md",
+      "title": "Miu Miu Handbag Luxury Fashion Film"
     },
     {
       "content_category": "Outfit Transition",
@@ -165,6 +209,17 @@
       "raw_model": "Seedance 2.5",
       "source_path": "cases/pink-prada-handbag-tokyo-campaign-film.md",
       "title": "Pink Prada Handbag Tokyo Campaign Film"
+    },
+    {
+      "content_category": "Cinematic Campaign",
+      "fashion_use_case": "Luxury fashion commercial",
+      "filename": "red-hooded-dress-luxury-fashion-film.md",
+      "media_type": "Video",
+      "normalized_model_key": "seedance-2-5",
+      "product_category": "Dress",
+      "raw_model": "Seedance 2.5",
+      "source_path": "cases/red-hooded-dress-luxury-fashion-film.md",
+      "title": "Red Hooded Dress Luxury Fashion Film"
     },
     {
       "content_category": "Product Commercial",

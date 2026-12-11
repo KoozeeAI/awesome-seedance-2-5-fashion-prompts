@@ -16,6 +16,10 @@ Explore prompts by their primary fashion output type.
 
 - [Silver Dress Multi-Outfit 3D Commercial](../cases/silver-dress-multi-outfit-3d-commercial.md)
 
+### Model Showcase (1)
+
+- [Autumn Blazer Fashion Commercial](../cases/autumn-blazer-fashion-commercial.md)
+
 ### Outfit Transition (7)
 
 - [Couture Ball Gown Palace Runway Video](../cases/couture-ball-gown-palace-runway-video.md)
@@ -26,10 +30,14 @@ Explore prompts by their primary fashion output type.
 - [Overhead Fan Multi-Look Transition Film](../cases/overhead-fan-multi-look-transition-film.md)
 - [Streetwear Multi-Look Editorial Campaign Video](../cases/streetwear-multi-look-editorial-campaign-video.md)
 
-### Cinematic Campaign (5)
+### Cinematic Campaign (9)
 
 - [Black Gown Wind Motion Editorial](../cases/black-gown-wind-motion-editorial.md)
+- [Black Outfit Luxury Fashion Commercial](../cases/black-outfit-luxury-fashion-commercial.md)
+- [Butterfly Couture Luxury Fashion Commercial](../cases/butterfly-couture-luxury-fashion-commercial.md)
 - [Champagne Silk Dress Cinematic Campaign](../cases/champagne-silk-dress-cinematic-campaign.md)
 - [Halloween Couture Collection Cinematic Campaign](../cases/halloween-couture-collection-cinematic-campaign.md)
+- [Miu Miu Handbag Luxury Fashion Film](../cases/miu-miu-handbag-luxury-fashion-film.md)
 - [Paris Luxury Outfit Cinematic Campaign](../cases/paris-luxury-outfit-cinematic-campaign.md)
 - [Pink Prada Handbag Tokyo Campaign Film](../cases/pink-prada-handbag-tokyo-campaign-film.md)
+- [Red Hooded Dress Luxury Fashion Film](../cases/red-hooded-dress-luxury-fashion-film.md)

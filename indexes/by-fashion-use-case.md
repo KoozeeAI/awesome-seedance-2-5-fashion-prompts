@@ -24,6 +24,10 @@ Explore prompts by their intended fashion use case.
 
 - [Overhead Autumn Outfit Transition Film](../cases/overhead-autumn-outfit-transition-film.md)
 
+### Fashion commercial and outfit showcase (1)
+
+- [Autumn Blazer Fashion Commercial](../cases/autumn-blazer-fashion-commercial.md)
+
 ### Footwear product commercial with strict sneaker design consistency and hero product shots (1)
 
 - [Futuristic Rocket Sneakers Product Commercial](../cases/futuristic-rocket-sneakers-product-commercial.md)
@@ -31,6 +35,19 @@ Explore prompts by their intended fashion use case.
 ### High-fashion editorial motion with voluminous dress drape and wind-driven hem fabric behavior (1)
 
 - [Black Gown Wind Motion Editorial](../cases/black-gown-wind-motion-editorial.md)
+
+### Luxury fashion campaign video featuring couture, butterfly jewelry, and a handbag (1)
+
+- [Butterfly Couture Luxury Fashion Commercial](../cases/butterfly-couture-luxury-fashion-commercial.md)
+
+### Luxury fashion commercial (2)
+
+- [Black Outfit Luxury Fashion Commercial](../cases/black-outfit-luxury-fashion-commercial.md)
+- [Red Hooded Dress Luxury Fashion Film](../cases/red-hooded-dress-luxury-fashion-film.md)
+
+### Luxury fashion film featuring a handbag showcase (1)
+
+- [Miu Miu Handbag Luxury Fashion Film](../cases/miu-miu-handbag-luxury-fashion-film.md)
 
 ### Luxury handbag product campaign with strict bag color, logo, and hardware consistency across editorial street scenes (1)
 

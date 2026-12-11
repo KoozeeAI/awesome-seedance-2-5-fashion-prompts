@@ -41,14 +41,45 @@ Seedance 2.5 is an AI video generation model. For fashion teams, it is relevant 
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 18 |
-| Video Prompts | 18 |
+| Total Prompts | 23 |
+| Video Prompts | 23 |
 | Product Categories | 5 |
-| Fashion Use Cases | 18 |
+| Fashion Use Cases | 22 |
 
 ## ✨ Fashion Prompt Examples
 
-### No. 1: Black Gown Wind Motion Editorial
+### No. 1: Autumn Blazer Fashion Commercial
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2124722907553157120/vid/avc1/348x640/uDCIpH9kWxvK-wxW.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Full Outfit · Fashion commercial and outfit showcase · Video.
+
+#### 💬 Prompt Preview
+
+```
+Create a realistic, high-quality cinematic fashion model video in vertical 9:16 format.
+A beautiful young Asian woman with long dark brown hair stands on an elegant city sidewalk surrounded by golden autumn trees. She wears a stylish beige blazer, light purple top, black tailored trousers, and elegant beige heels.
+She confidently poses like a professional fashion model, slowly walking toward the camera, smiling naturally, waving her hand, turning gracefully to show her outfit, and playfully moving her hair. Then the camera smoothly moves closer for beautiful fashion close-ups as she smiles and poses with her hands on her waist.
+Beautiful golden-hour sunlight, falling autumn leaves, luxury fashion commercial aesthetic, realistic skin texture, natural body movements, smooth cinematic camera motion, sharp details, professional photography, consistent face and outfit.
+```
+
+**[View full prompt →](./cases/autumn-blazer-fashion-commercial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.5
+- **Media Type:** Video
+- **Fashion Use Case:** Fashion commercial and outfit showcase
+- **Content Category:** Model Showcase
+- **Product Category:** Full Outfit
+- **Creator:** Hassan (@Hassanlaurent)
+- **Source:** [View original source](https://x.com/Hassanlaurent/status/2124722927023378763)
+
+---
+
+### No. 2: Black Gown Wind Motion Editorial
 
 #### ▶️ Video Preview
 
@@ -89,7 +120,73 @@ Cinematic slow-motion portrait of a woman in a massive, voluminous black dress w
 
 ---
 
-### No. 2: Champagne Silk Dress Cinematic Campaign
+### No. 3: Black Outfit Luxury Fashion Commercial
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2128748015729147904/vid/avc1/1088x1934/CNARiQOlTzQY4Ob2.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Full Outfit · Luxury fashion commercial · Video.
+
+#### 💬 Prompt Preview
+
+```
+Short Video Prompt:
+
+A handsome young male fashion model wearing a premium black outfit, walking confidently in a cinematic dark studio, followed by stylish poses on a modern city street at night. Transition into warm indoor close-up shots showing his facial expressions and outfit details. Ultra-realistic face, natural movements, luxury fashion commercial, cinematic lighting, professional camera angles, 4K quality. Add text: “Discover Your Style. Wear Your Confidence.”
+
+#madewithmanto
+#mantobydashverse
+```
+
+**[View full prompt →](./cases/black-outfit-luxury-fashion-commercial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.5
+- **Media Type:** Video
+- **Fashion Use Case:** Luxury fashion commercial
+- **Content Category:** Cinematic Campaign
+- **Product Category:** Full Outfit
+- **Creator:** AI Creater (@Creator_arti11)
+- **Source:** [View original source](https://x.com/Creator_arti11/status/2128748328028713215)
+
+---
+
+### No. 4: Butterfly Couture Luxury Fashion Commercial
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2121618368172044288/vid/avc1/2880x2160/QZ3hroScaR7cinlW.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Luxury fashion campaign video featuring couture, butterfly jewelry, and a handbag · Video.
+
+#### 💬 Prompt Preview
+
+```
+Create a luxurious, cinematic fantasy fashion campaign inspired by an ethereal blue butterfly collection. A beautiful female model with long flowing hair walks gracefully through a futuristic midnight-blue runway, wearing an elegant translucent silver-blue couture gown decorated with delicate floral embroidery, sparkling crystals, and butterfly-inspired details.
+
+Cut to an extreme macro close-up of her neckline, revealing a delicate blue butterfly pendant resting against her skin. A breathtaking luminous blue butterfly lands on an intricately designed luxury silver handbag with quilted butterfly-wing textures and sparkling blue gemstones.
+
+The scene transitions into a magical enchanted forest at night. The model stands in the center of a circular field of glowing blue butterflies. Thousands of tiny luminous butterflies swirl around her, forming a giant spiraling vortex of sparkling blue light. The butterflies rise dramatically into the sky like a magical waterfall, surrounding her in a
+```
+...
+
+**[View full prompt →](./cases/butterfly-couture-luxury-fashion-commercial.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.5
+- **Media Type:** Video
+- **Fashion Use Case:** Luxury fashion campaign video featuring couture, butterfly jewelry, and a handbag
+- **Content Category:** Cinematic Campaign
+- **Product Category:** Mixed Fashion
+- **Creator:** Talia (@TaliaAariz)
+- **Source:** [View original source](https://x.com/TaliaAariz/status/2121619116687593667)
+
+---
+
+### No. 5: Champagne Silk Dress Cinematic Campaign
 
 #### ▶️ Video Preview
 
@@ -130,7 +227,7 @@ SHOT 03 — Floral Beauty Close-Up: She gently lifts the bouquet toward her face
 
 ---
 
-### No. 3: Couture Ball Gown Palace Runway Video
+### No. 6: Couture Ball Gown Palace Runway Video
 
 #### ▶️ Video Preview
 
@@ -164,7 +261,7 @@ A stunning blonde fashion model gracefully walks and poses in a luxurious palace
 
 ---
 
-### No. 4: Everyday to Couture One-Shot Commercial
+### No. 7: Everyday to Couture One-Shot Commercial
 
 #### ▶️ Video Preview
 
@@ -216,7 +313,7 @@ This is where detailed prompting makes a huge difference.
 
 ---
 
-### No. 5: Futuristic Rocket Sneakers Product Commercial
+### No. 8: Futuristic Rocket Sneakers Product Commercial
 
 #### ▶️ Video Preview
 
@@ -267,7 +364,7 @@ The sneakers are futuristic luxury footwear @
 
 ---
 
-### No. 6: Halloween Couture Collection Cinematic Campaign
+### No. 9: Halloween Couture Collection Cinematic Campaign
 
 #### ▶️ Video Preview
 
@@ -309,7 +406,7 @@ Rapid, seamless transformations: the model becomes a glamorous witch with a scul
 
 ---
 
-### No. 7: Lime Green Clog Product Commercial
+### No. 10: Lime Green Clog Product Commercial
 
 #### ▶️ Video Preview
 
@@ -352,7 +449,51 @@ Scene 3: Dramatic aerial cinematic shot of the model sitting on the edge of a ve
 
 ---
 
-### No. 8: NYC Crosswalk Multi-Look Fashion Film
+### No. 11: Miu Miu Handbag Luxury Fashion Film
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2124835580668190720/vid/avc1/1920x1080/185eAwIcr9UsFSYw.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Handbag · Luxury fashion film featuring a handbag showcase · Video.
+
+#### 💬 Prompt Preview
+
+```
+JOSEPHINE & HER RED THINGS
+30-Second Cinematic Fashion Film | 16:9
+Create a 30-second luxury fashion film with a witty, elegant female narrator telling the story of Josephine and her obsession with collecting red things.
+
+CHARACTER LOCK: Use the provided character sheet for Josephine. Preserve her exact facial features, hairstyle, body proportions, and white Miu Miu blazer mini dress throughout the entire film.
+
+0:00–0:04 | INTRODUCTION
+
+Visual: Wide cinematic shot of a beautiful French mansion. A vintage cherry-red convertible is parked outside. Josephine steps out gracefully in her white outfit. Close-up of her face.
+Narrator (warm, sophisticated, slightly amused):
+"Yeah, this is Josephine. Josephine collects red things."
+0:04–0:08 | THE CAR & FURNITURE
+
+Visual: Quick cuts of Josephine admiring her glossy red convertible, followed by a luxurious red velvet sofa inside her mansion. She sits down possessively and gives the camera a serious look.
+Narrator:
+"It started with the car, then
+```
+...
+
+**[View full prompt →](./cases/miu-miu-handbag-luxury-fashion-film.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.5
+- **Media Type:** Video
+- **Fashion Use Case:** Luxury fashion film featuring a handbag showcase
+- **Content Category:** Cinematic Campaign
+- **Product Category:** Handbag
+- **Creator:** Soulful Ai (@soulful__ai)
+- **Source:** [View original source](https://x.com/soulful__ai/status/2124835996621750365)
+
+---
+
+### No. 12: NYC Crosswalk Multi-Look Fashion Film
 
 #### ▶️ Video Preview
 
@@ -399,7 +540,7 @@ Look 7: all black again, woman leather jack
 
 ---
 
-### No. 9: Orange-White Running Sneaker Cinematic Commercial
+### No. 13: Orange-White Running Sneaker Cinematic Commercial
 
 #### ▶️ Video Preview
 
@@ -442,7 +583,7 @@ Dynamic tracking shot of the same man running energetically through the city str
 
 ---
 
-### No. 10: Orthopedic Slides Footwear Product Commercial
+### No. 14: Orthopedic Slides Footwear Product Commercial
 
 #### ▶️ Video Preview
 
@@ -487,7 +628,7 @@ Scene 3 (6–8s): Extreme close-up of the textured olive-green strap and black c
 
 ---
 
-### No. 11: Overhead Autumn Outfit Transition Film
+### No. 15: Overhead Autumn Outfit Transition Film
 
 #### ▶️ Video Preview
 
@@ -540,7 +681,7 @@ Preserve Yuna’s exact:
 
 ---
 
-### No. 12: Overhead Cinematic Multi-Outfit Transition
+### No. 16: Overhead Cinematic Multi-Outfit Transition
 
 #### ▶️ Video Preview
 
@@ -575,7 +716,7 @@ A cinematic top-down overhead shot of a young Asian woman lying barefoot on an e
 
 ---
 
-### No. 13: Overhead Fan Multi-Look Transition Film
+### No. 17: Overhead Fan Multi-Look Transition Film
 
 #### ▶️ Video Preview
 
@@ -621,7 +762,7 @@ M
 
 ---
 
-### No. 14: Paris Luxury Outfit Cinematic Campaign
+### No. 18: Paris Luxury Outfit Cinematic Campaign
 
 #### ▶️ Video Preview
 
@@ -673,7 +814,7 @@ Prompt -
 
 ---
 
-### No. 15: Pink Prada Handbag Tokyo Campaign Film
+### No. 19: Pink Prada Handbag Tokyo Campaign Film
 
 #### ▶️ Video Preview
 
@@ -716,7 +857,48 @@ Use ONE consistent young female model throughout. Keep the same face, hairstyle,
 
 ---
 
-### No. 16: Retro Running Sneaker Ad Storyboard
+### No. 20: Red Hooded Dress Luxury Fashion Film
+
+**[Watch original video →](https://video.twimg.com/amplify_video/2125852480366108672/vid/avc1/720x1280/TktW8QBRJLG1_1oF.mp4)**
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Dress · Luxury fashion commercial · Video.
+
+#### 💬 Prompt Preview
+
+```
+Create a 15-second ultra-realistic cinematic fashion film.
+
+A beautiful young woman wearing an elegant flowing deep-red hooded dress walks slowly through a luxurious modern architectural hallway with tall glass windows and dramatic natural lighting. Several enormous polished golden spheres float and move gracefully around her, creating a surreal luxury fashion atmosphere.
+
+Scene & Motion:
+
+- 0–5 seconds: The woman slowly walks forward, her red dress flowing naturally with every step.
+- 5–10 seconds: A giant reflective golden sphere moves smoothly across the foreground while the camera follows her.
+- 10–15 seconds: The camera gradually pulls back to reveal multiple floating golden spheres surrounding the woman in the magnificent hallway.
+
+Visual Style: High-end luxury fashion commercial, photorealistic 3D visuals, deep red fabric, reflective metallic gold, elegant architecture, cinematic shadows, warm sunlight, realistic reflections and premium editorial aesthetics.
+
+Camera: Smooth cine
+```
+...
+
+**[View full prompt →](./cases/red-hooded-dress-luxury-fashion-film.md)**
+
+#### 🏷️ Details
+
+- **Model:** Seedance 2.5
+- **Media Type:** Video
+- **Fashion Use Case:** Luxury fashion commercial
+- **Content Category:** Cinematic Campaign
+- **Product Category:** Dress
+- **Creator:** Ali (@CodesWithAli)
+- **Source:** [View original source](https://x.com/CodesWithAli/status/2125852522367823926)
+
+---
+
+### No. 21: Retro Running Sneaker Ad Storyboard
 
 #### ▶️ Video Preview
 
@@ -764,7 +946,7 @@ Cinematic low-angle full-body shot of the male model walking confidently through
 
 ---
 
-### No. 17: Silver Dress Multi-Outfit 3D Commercial
+### No. 22: Silver Dress Multi-Outfit 3D Commercial
 
 #### ▶️ Video Preview
 
@@ -812,7 +994,7 @@ Suddenly, the entire store begins
 
 ---
 
-### No. 18: Streetwear Multi-Look Editorial Campaign Video
+### No. 23: Streetwear Multi-Look Editorial Campaign Video
 
 #### ▶️ Video Preview
 
@@ -880,6 +1062,8 @@ Discover a fashion prompt → review the result → open the complete prompt →
 - [Kling 4.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-kling-4-fashion-prompts)
 - [GPT Image 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-5-fashion-prompts)
 - [GPT Image 2 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-fashion-prompts)
+- [GPT Image 2.6 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-6-fashion-prompts)
+- [Seedance 2.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-0-fashion-prompts)
 
 ## 📚 Source & Attribution
 
